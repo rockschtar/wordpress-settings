@@ -1,7 +1,7 @@
 {
   "name": "wordpress-settings",
   "author": "Stefan Helmer <rockschtar@pm.me>",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "config": {
     "webpack_src_dir": "js/Blocks",
     "output_path": "dist/wp",

@@ -1,6 +1,6 @@
 {
   "name": "rockschtar/wordpress-settings",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "description": "WordPress Settings Utility/Helper for usage with roots/bedrock (mu-plugin)",
   "type": "wordpress-muplugin",
   "funding": [
