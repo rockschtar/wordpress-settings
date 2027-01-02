@@ -68,4 +68,4 @@ add_action('rswp_create_settings', function (): void {
 
 ## License
 
-[MIT](https://choosealicense.com/licenses/mit/)
+[GPL-3.0-only](https://www.gnu.org/licenses/gpl-3.0.html)

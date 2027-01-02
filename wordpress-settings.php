@@ -10,8 +10,9 @@
  * Requires at least: 6.4
  * Author: Stefan Helmer
  * Author URI: https://eracer.de
- * License: MIT License
- * License URI: https://tldrlegal.com/license/mit-license
+ * Copyright: 2024 Stefan Helmer
+ * License: GPL-3.0-only
+ * License URI: https://www.gnu.org/licenses/gpl-3.0.html
  **/
 
 define('RWPS_PLUGIN_DIR', plugin_dir_path(__FILE__));
