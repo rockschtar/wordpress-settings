@@ -41,4 +41,3 @@ node_modules
 *.sql
 *.tar.gz
 *.zip
-pnpm-lock.yaml
